@@ -431,7 +431,7 @@ The UML Use Case Diagram represents the interactions between different actors an
 
 **Figure: UML Use Case Diagram**
 
-![UML Use Case Diagram]
+[UML Use Case Diagram]
 <img width="723" height="1047" alt="Use-Case" src="https://github.com/user-attachments/assets/bf543aa5-1763-4f78-b846-d04a20553e07" />
 
 ## 3.2 State Diagram
@@ -443,7 +443,8 @@ The project uses state diagrams to represent important system processes and thei
 
 **Figure: State Diagram**
 
-![State Diagram](images/state-diagram.png)
+[State Diagram]
+<img width="1032" height="2087" alt="State-Diagram" src="https://github.com/user-attachments/assets/505c0479-cf64-4ac3-9304-77de015a2ffa" />
 
 ## 3.3 Data Flow Diagram
 
@@ -451,15 +452,20 @@ The Data Flow Diagram (DFD) represents how information moves between users, the 
 
 **Level 0 DFD:**
 
-The main process is JobBuddy, which receives information from users and interacts with external services to generate documents and provide job-related information.
+The main process is JobBuddy, which recei
+
+ves information from users and interacts with external services to generate documents and provide job-related information.
 
 **Figure: Level 0 DFD Diagram**
 
-![Level 0 DFD](images/dfd-level-0.png)
+
+[Level 0 DFD]
+<img width="692" height="352" alt="DFD0" src="https://github.com/user-attachments/assets/ac6e69de-cac1-4edd-a5ec-562688ebf19b" />
 
 ## 3.4 Use Case Narratives
 
 The following use case narratives describe the main interactions between users and the JobBuddy system.
+
 
 ### UC-01: Register Account
 
