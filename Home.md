@@ -15,9 +15,6 @@ School | School of Engineering, Technology and Sciences
 Group | Group 5
 Submission Date | November 28, 2026
 
-<div><hr></div><h1><span>13. Conclusion</span></h1><p><span>JobBuddy is an AI-powered web application developed to simplify the process of preparing job application documents and finding suitable employment opportunities.</span></p><p><span>The project combines AI-powered resume generation, personalized cover letter creation, and job-finding functionalities into one platform.</span></p><p><span>By using HTML5, CSS3, Vanilla JavaScript, Supabase, and the Groq API, the team developed a modular application structure that supports maintainability and future improvements.</span></p><p><span>Throughout the project, the team applied software engineering concepts such as requirement elicitation, requirement analysis, UML modeling, architectural design, coding standards, source code documentation, usability principles, and unit testing.</span></p><p><span>Overall, JobBuddy demonstrates how AI and modern web technologies can help students, fresh graduates, and professionals prepare for employment opportunities more efficiently.</span></p><div><hr></div><p><strong><span>Project:</span></strong><span> JobBuddy – AI Resume and Cover Letter Builder with Job Finder</span></p><p><strong><span>Course:</span></strong><span> CSE451 – Software Engineering</span></p><p><strong><span>Group:</span></strong><span> 5</span></p><p><strong><span>Semester:</span></strong><span> Autumn 2026</span></p><p><strong><span>Submission Date:</span></strong><span> November 28, 2026</span></p><!--EndFragment-->
-</body>
-</html># JobBuddy – AI Resume and Cover Letter Builder with Job Finder
 
 **Final Project Report | CSE451 – Software Engineering**
 
