@@ -1,1562 +1,1294 @@
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-03d04768-7fff-1fcd-827c-154ec36bc10b"><h1 dir="ltr" style="line-height:1.38;text-align: center;margin-top:11pt;margin-bottom:10pt;"><span style="font-size:23pt;font-family:'Times New Roman',serif;color:#1f4e79;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">FINAL PROJECT REPORT</span></h1><h1 dir="ltr" style="line-height:1.38;text-align: center;margin-top:11pt;margin-bottom:10pt;"><span style="font-size:17pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">JobBuddy: AI Resume and Cover Letter Builder with Job Finder</span></h1><br /><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Submitted to:&nbsp;</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:17pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Dr. Md. Mushfique Anwar</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Dept. of Computer Science and Engineering</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">School of Engineering, Technology and Sciences</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><br /></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Course</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span class="Apple-tab-span" style="white-space:pre;">	</span></span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">: CSE451</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Course Title: Software Engineering</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Section: 02</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Semester: AUTUMN 2026</span></p><p dir="ltr" style="line-height:1.38;text-align: center;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:12pt 0pt 12pt 0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Submitted By:</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:17pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Group 5</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><br /></p><div dir="ltr" style="margin-left:0pt;" align="left">
-NAME | ID
+<!--StartFragment--><h1><span>JobBuddy – AI Resume and Cover Letter Builder with Job Finder</span></h1><p><strong><span>Final Project Report | CSE451 – Software Engineering</span></strong></p><div><hr></div><h2><span>Project Information</span></h2>
+Field | Details
 -- | --
-Mostofa Ahmed Sajid | 2330066
-Kazi Ismat Nahar Epthi | 2330813
-Mithila Akter | 2220690
-Sayma Akter | 2320543
+Project Name | JobBuddy
+Project Type | AI-Powered Web Application
+Course Code | CSE451
+Course Title | Software Engineering
+Section | 02
+Semester | Autumn 2026
+Submitted To | Dr. Md. Mushfique Anwar
+Department | Computer Science and Engineering
+School | School of Engineering, Technology and Sciences
+Group | Group 5
+Submission Date | November 28, 2026
 
-</div><br /><br /></b><!--EndFragment-->
+<div><hr></div><h1><span>13. Conclusion</span></h1><p><span>JobBuddy is an AI-powered web application developed to simplify the process of preparing job application documents and finding suitable employment opportunities.</span></p><p><span>The project combines AI-powered resume generation, personalized cover letter creation, and job-finding functionalities into one platform.</span></p><p><span>By using HTML5, CSS3, Vanilla JavaScript, Supabase, and the Groq API, the team developed a modular application structure that supports maintainability and future improvements.</span></p><p><span>Throughout the project, the team applied software engineering concepts such as requirement elicitation, requirement analysis, UML modeling, architectural design, coding standards, source code documentation, usability principles, and unit testing.</span></p><p><span>Overall, JobBuddy demonstrates how AI and modern web technologies can help students, fresh graduates, and professionals prepare for employment opportunities more efficiently.</span></p><div><hr></div><p><strong><span>Project:</span></strong><span> JobBuddy – AI Resume and Cover Letter Builder with Job Finder</span></p><p><strong><span>Course:</span></strong><span> CSE451 – Software Engineering</span></p><p><strong><span>Group:</span></strong><span> 5</span></p><p><strong><span>Semester:</span></strong><span> Autumn 2026</span></p><p><strong><span>Submission Date:</span></strong><span> November 28, 2026</span></p><!--EndFragment-->
 </body>
-</html>FINAL PROJECT REPORT
-JobBuddy: AI Resume and Cover Letter Builder with Job Finder
-
-Submitted to: 
-Dr. Md. Mushfique Anwar
-Dept. of Computer Science and Engineering
-School of Engineering, Technology and Sciences
-
-
-Course	: CSE451
-Course Title: Software Engineering
-Section: 02
-Semester: AUTUMN 2026
-
-Submitted By:
-Group 5
-
-
-NAME
-ID
-Mostofa Ahmed Sajid
-2330066
-Kazi Ismat Nahar Epthi
-2330813
-Mithila Akter
-2220690
-Sayma Akter
-2[32](https://docs.google.com/document/d/1EIMfb1yuyzCgd-teyd_rSz3E5utcNeSN9oP4h29E4G8/edit?tab=t.0#heading=h.w4a925m6c6pk)0543
-
-Submission Date: November 28, 2026
-
-
-
-
-
-
-
-
-Software Requirement Specification (SRS)	5
-1. Introduction	5
-1.1 Purpose	5
-1.2 Document Conventions	6
-1.2.1 Language	6
-1.2.2 Formatting	6
-1.2.3 Requirement Notation	6
-1.3 Intended Audience & Reading Suggestions	6
-1.4 Project Scope	6
-2. Overall Description	7
-2.1 Product Perspective	7
-2.2 Product Features	7
-2.3 User Classes and Characteristics	8
-a. Students & Fresh Graduates	8
-b. Job Seekers / Professionals	8
-c. Admin	8
-2.4 Operating Environment	8
-2.5 Design & Implementation Constraints	8
-2.6 User Documentation	9
-2.7 Assumptions and Dependencies	9
-3.1 User Registration & Login	9
-3.2. User Profile Management	10
-3.3. AI Resume Builder	10
-3.4. AI Cover Letter Generator	10
-3.5. Job Finder and Recommendation System	10
-4.1 User Registration & Login	11
-4.1.1 Description and Priority	11
-4.1.2 Stimulus/Response Sequences	11
-4.1.3 Functional Requirements	11
-4.2 User Profile Management	11
-4.2.1 Description and Priority	11
-4.2.2 Stimulus/Response Sequences	11
-4.2.3 Functional Requirements	11
-4.3 AI Resume Builder	12
-4.3.1 Description and Priority	12
-4.3.2 Stimulus/Response Sequences	12
-4.3.3 Functional Requirements	12
-4.4 AI Cover Letter Generator	12
-4.4.1 Description and Priority	12
-4.4.2 Stimulus/Response Sequences	12
-4.4.3 Functional Requirements	13
-4.5 Job Finder & Recommendation System	13
-4.5.1 Description and Priority	13
-4.5.2 Stimulus/Response Sequences	13
-4.5.3 Functional Requirements	13
-5. External Interface Requirements	13
-5.1 User Interfaces	13
-5.2 Hardware Interfaces	14
-5.3 Software Interfaces	14
-5.4 Communication Interfaces	14
-6.1 Performance Requirements	14
-6.2 Safety Requirements	15
-6.3 Security Requirements	15
-6.4 Software Quality Attributes	15
-1. Performance	15
-2. Reliability	15
-3. Security	15
-4. Usability	15
-5. Scalability	16
-6. Availability	16
-7. Compatibility	16
-8. Maintainability	16
-7. Other Requirements	16
-8. Requirement Elicitation	16
-8.1 Techniques Used	16
-8.1.1. Interviews	16
-8.1.2. Questionnaire/Survey	17
-8.1.3. Observation	17
-8.2 Preparation: MoSCoW Prioritization	17
-M – Must Have (Critical Features)	17
-S – Should Have (Important but not critical)	17
-C – Could Have (Nice additions)	17
-W – Won’t Have for Now (Future scope)	18
-8.3 Conducting the Elicitation	18
-8.4 Analysis of the Results	18
-Key User Needs	18
-Translated System Requirements	19
-8.5 Difficulties Faced During Requirement Elicitation	19
-8.5.1. Limited User Availability	19
-8.5.2. Unclear Expectations	19
-8.5.3. Diverse Preferences	19
-8.5.4. Technology Understanding	19
-8.5.5. Incomplete Survey Responses	19
-9. Requirement Analysis and Negotiation	19
-9.1 SMART Objectives	20
-S – Specific	20
-M – Measurable	20
-A – Achievable	20
-R – Relevant	20
-T – Time-bound	20
-9.2 MoSCoW Consensus	20
-M – Must Have (Mandatory Features)	20
-S – Should Have (Important but not essential)	21
-C – Could Have (Optional enhancements)	21
-W – Won’t Have for Now (Excluded features)	21
-9.3 Requirement Classifications	22
-9.3.1. Functional Requirements	22
-9.3.2. Nonfunctional Requirements	22
-9.3.3. Technical Requirements	22
-9.3.4. Business Requirements	23
-9.3.5. Stakeholder Requirements	23
-Software Design Specification (SDS)	23
-UML Use Case Diagram	23
-State Diagram	24
-DFD Diagram	25
-Use Case Narratives	32
-Architectural Pattern	34
-Architectural Pattern Applied	34
-Architecture Structure	34
-Architectural Diagram	36
-Rationale for Selecting This Architecture	36
-Implementation	36
-Coding Standards and Guidelines	[38](https://docs.google.com/document/d/1EIMfb1yuyzCgd-teyd_rSz3E5utcNeSN9oP4h29E4G8/edit?tab=t.0#heading=h.nzewa4ssi0x1)
-Source Code Documentation Tool	39
-UI Design	39
-Nielsen's Usability Heuristics	42
-Unit Testing (Test Coverage and Quality)	43
-Trello and Discord Usage	44
-Evidence of Usage of Git	44
-Individual Team Member Contributions	44
+</html># JobBuddy – AI Resume and Cover Letter Builder with Job Finder
+
+**Final Project Report | CSE451 – Software Engineering**
+
+---
+
+## Project Information
+
+| Field | Details |
+|---|---|
+| Project Name | JobBuddy |
+| Project Type | AI-Powered Web Application |
+| Course Code | CSE451 |
+| Course Title | Software Engineering |
+| Section | 02 |
+| Semester | Autumn 2026 |
+| Submitted To | Dr. Md. Mushfique Anwar |
+| Department | Computer Science and Engineering |
+| School | School of Engineering, Technology and Sciences |
+| Group | Group 5 |
+| Submission Date | November 28, 2026 |
+
+### Submitted By
+
+| Name | Student ID |
+|---|---|
+| Mostofa Ahmed Sajid | 2330066 |
+| Kazi Ismat Nahar Epthi | 2330813 |
+| Mithila Akter | 2220690 |
+| Sayma Akter | 2320543 |
 
-Software Requirement Specification (SRS) 
-1. Introduction
-This document explains the software requirements for the AI-Powered Resume & Cover Letter Builder and Job Finder application. It includes both functional requirements (what the system will do) and non-functional requirements (how the system will perform).
-The main goal of this document is to help all stakeholders understand how the system works and to guide the development process. It can also be used later as a reference if any issues or changes come up during development.
-The AI-Powered Resume & Cover Letter Builder and Job Finder is a web-based application that helps users create professional resumes and cover letters using artificial intelligence. It also helps users find suitable job opportunities that match their skills, experience, and preferences. The system aims to make the job search process easier, faster, and more effective for all users.
-1.1 Purpose
-The purpose of this SRS document is to clearly describe all the requirements for the AI-Powered Resume & Cover Letter Builder and Job Finder. The document will guide developers, testers, and stakeholders throughout the project lifecycle.
- The system’s goal is to help users easily create professional resumes, generate personalized cover letters using AI, and find suitable job opportunities based on their skills and preferences.
-1.2 Document Conventions
-This SRS follows simple formatting and writing rules to make the document easy to read and understand:
-1.2.1 Language
-Simple and clear English is used throughout the document.
+---
 
+# Table of Contents
 
-Technical terms are explained in the glossary.
+1. [[Introduction](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#1-introduction)](#1-introduction)
+2. [[Software Requirement Specification (SRS)](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#2-software-requirement-specification-srs)](#2-software-requirement-specification-srs)
+   - [[Purpose](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#21-purpose)](#21-purpose)
+   - [[Project Scope](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#22-project-scope)](#22-project-scope)
+   - [[Overall Description](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#23-overall-description)](#23-overall-description)
+   - [[Product Features](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#24-product-features)](#24-product-features)
+   - [[User Classes](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#25-user-classes-and-characteristics)](#25-user-classes-and-characteristics)
+   - [[Operating Environment](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#26-operating-environment)](#26-operating-environment)
+   - [[Functional Requirements](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#27-functional-requirements)](#27-functional-requirements)
+   - [[Nonfunctional Requirements](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#28-nonfunctional-requirements)](#28-nonfunctional-requirements)
+   - [[External Interface Requirements](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#29-external-interface-requirements)](#29-external-interface-requirements)
+   - [[Requirement Elicitation](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#210-requirement-elicitation)](#210-requirement-elicitation)
+   - [[Requirement Analysis and Negotiation](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#211-requirement-analysis-and-negotiation)](#211-requirement-analysis-and-negotiation)
+3. [[Software Design Specification (SDS)](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#3-software-design-specification-sds)](#3-software-design-specification-sds)
+   - [[UML Use Case Diagram](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#31-uml-use-case-diagram)](#31-uml-use-case-diagram)
+   - [[State Diagram](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#32-state-diagram)](#32-state-diagram)
+   - [[Data Flow Diagram](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#33-data-flow-diagram)](#33-data-flow-diagram)
+   - [[Use Case Narratives](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#34-use-case-narratives)](#34-use-case-narratives)
+4. [[System Architecture](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#4-system-architecture)](#4-system-architecture)
+   - [[Architectural Pattern](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#41-architectural-pattern)](#41-architectural-pattern)
+   - [[Architecture Structure](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#42-architecture-structure)](#42-architecture-structure)
+   - [[Architectural Diagram](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#43-architectural-diagram)](#43-architectural-diagram)
+   - [[Implementation](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#44-implementation)](#44-implementation)
+5. [[Coding Standards and Guidelines](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#5-coding-standards-and-guidelines)](#5-coding-standards-and-guidelines)
+6. [[Source Code Documentation Tool](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#6-source-code-documentation-tool)](#6-source-code-documentation-tool)
+7. [[User Interface Design](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#7-user-interface-design)](#7-user-interface-design)
+8. [[Nielsen's Usability Heuristics](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#8-nielsens-usability-heuristics)](#8-nielsens-usability-heuristics)
+9. [[Unit Testing](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#9-unit-testing)](#9-unit-testing)
+10. [[Project Management Tools](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#10-project-management-tools)](#10-project-management-tools)
+11. [[Version Control – Git and GitHub](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#11-version-control-git-and-github)](#11-version-control-git-and-github)
+12. [[Individual Team Member Contributions](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#12-individual-team-member-contributions)](#12-individual-team-member-contributions)
+13. [[Conclusion](https://github.com/sajidahmed5/Software-Project/wiki/Home/_edit#13-conclusion)](#13-conclusion)
 
+---
 
-1.2.2 Formatting
-Section headings are numbered following the IEEE SRS structure (1, 1.1, 1.2, etc.).
+# 1. Introduction
 
+JobBuddy is an AI-powered web application designed to simplify the job application process. It helps users create professional resumes, generate personalized cover letters, and discover suitable job opportunities through a single platform.
 
-Bold text is used for key terms and important points.
+Creating a professional resume and writing a customized cover letter can be challenging and time-consuming, especially for students and fresh graduates. JobBuddy addresses these problems by using Artificial Intelligence to generate and improve professional documents based on users' personal information, education, skills, and experience.
 
+The application also provides a job-finding feature that helps users explore opportunities based on their skills and preferences.
 
-Bullet points are used to present information clearly.
+The main objective of JobBuddy is to make job preparation easier, faster, and more accessible.
 
-Tables are used for structured data such as glossary terms.
+## 1.1 Project Objectives
 
+The primary objectives of JobBuddy are:
 
-1.2.3 Requirement Notation
-“The system shall…” is used for functional requirements.
+- To provide an AI-powered resume-building system.
+- To generate personalized cover letters for different job positions.
+- To help users discover relevant job opportunities.
+- To allow users to manage their personal and professional information.
+- To provide document editing, saving, and downloading facilities.
+- To create a simple and user-friendly experience for students, graduates, and professionals.
 
+---
 
-“The system should…” is used for recommendations or optional behaviors.
+# 2. Software Requirement Specification (SRS)
 
+## 2.1 Purpose
 
-Nonfunctional requirements describe system qualities (e.g., performance, security).
+The purpose of the Software Requirement Specification (SRS) is to describe the functional and nonfunctional requirements of JobBuddy.
 
+This document provides a clear understanding of the system for developers, testers, instructors, and future users. It also serves as a reference throughout the software development lifecycle.
 
-1.3 Intended Audience & Reading Suggestions
-Developers – to understand system features and architecture.
+The system focuses on three major functionalities:
 
+1. AI Resume Builder
+2. AI Cover Letter Generator
+3. Job Finder and Recommendation System
 
-Testers – to design test cases from functional requirements.
+## 2.2 Project Scope
 
+JobBuddy is designed to provide a complete platform for users who want to prepare professional job application documents and search for employment opportunities.
 
-Instructors/Evaluators – to assess the completeness of the project.
+The system allows users to:
 
+- Create and manage personal profiles.
+- Generate professional resumes using AI.
+- Select and customize resume templates.
+- Generate personalized cover letters.
+- Edit and improve generated content.
+- Search for job opportunities.
+- Filter jobs based on different criteria.
+- Save or bookmark interesting job postings.
+- Download resumes and cover letters in supported formats.
 
-Students/job seekers – future system users.
+The initial version focuses on individual job seekers. Employer dashboards, direct job applications, and mobile applications are outside the current project scope and may be considered for future development.
 
+## 2.3 Overall Description
 
-1.4 Project Scope
-The AI-Powered Resume & Cover Letter Builder and Job Finder is designed to provide a complete solution for people looking for jobs by helping them create professional documents and find suitable job opportunities in one platform.
-The system will allow users to:
-Create and edit resumes and cover letters automatically using AI based on their personal details, education, experience, and skills.
+### Product Perspective
 
+JobBuddy is a standalone web-based application that integrates AI services and cloud database functionality.
 
-Choose from different templates and designs to make their resumes and cover letters more attractive and professional.
+The frontend is developed using HTML5, CSS3, and Vanilla JavaScript. Supabase provides authentication and database management, while the Groq API supports AI-powered content generation.
 
+### Product Features
 
-Get personalized job recommendations based on their profile, skills, and job preferences.
+| Feature | Description |
+|---|---|
+| User Authentication | Registration, login, and account management |
+| Profile Management | Manage personal information, education, skills, and experience |
+| AI Resume Builder | Generate and customize professional resumes |
+| AI Cover Letter Generator | Generate job-specific cover letters |
+| Job Finder | Search and explore available job opportunities |
+| Job Recommendations | Suggest relevant opportunities based on user information |
+| Saved Jobs | Bookmark and manage interesting job postings |
+| Document Management | Save, edit, and download generated documents |
 
+## 2.4 User Classes and Characteristics
 
-Save, download, or share their resumes and cover letters easily in different formats such as PDF or Word.
+**1. Students and Fresh Graduates**
 
+- May have limited professional experience.
+- Need assistance creating their first professional resume.
+- Want to discover entry-level job and internship opportunities.
 
-Update their profile anytime to get the latest job matches.
+**2. Job Seekers and Professionals**
 
+- May already have an existing resume.
+- Need customized resumes and cover letters.
+- Want to explore opportunities that match their experience and skills.
 
-The project will mainly focus on creating a web-based platform, but it can also be extended to a mobile application in the future. It aims to help students, job seekers, and working professionals save time and improve their chances of getting hired.
-However, the system will not include direct job applications or employer-side features (such as posting jobs or managing applications) in the initial version. Future updates may include these advanced features for a more complete experience.
-In summary, the scope of this project is to develop an intelligent, user-friendly, and efficient platform that simplifies resume building, cover letter writing, and job searching for all types of users.
-2. Overall Description
-2.1 Product Perspective
-This is a web-based application that uses AI to create resumes and cover letters. It also connects with job listing APIs to display recommended jobs.
- It is standalone but can be expanded with mobile versions or employer dashboards in the future.
-2.2 Product Features
-AI resume builder
+**3. Administrator**
 
+- Manages platform-related information.
+- Has access to authorized management functions.
+- Helps maintain the platform's overall operation.
 
-AI cover letter generator
+## 2.5 Operating Environment
 
+| Component | Requirement |
+|---|---|
+| Operating Systems | Windows, macOS, Linux, Android, iOS |
+| Browsers | Chrome, Firefox, Edge, Safari |
+| Frontend | HTML5, CSS3, JavaScript |
+| Backend Services | Supabase |
+| Database | Supabase PostgreSQL |
+| AI Integration | Groq API |
+| Internet | Stable internet connection |
+| Devices | Desktop, laptop, tablet, and mobile |
 
-Job search and recommendation
+## 2.6 Design and Implementation Constraints
 
+- User information must be stored securely.
+- AI API usage may be limited by service restrictions.
+- Job listings depend on external job-search services.
+- HTTPS must be used for secure communication.
+- The application requires a modern browser with JavaScript support.
+- External service failures may temporarily affect certain functionalities.
 
-User profile management
+## 2.7 User Documentation
 
+The system may provide the following documentation and assistance:
 
-Document download and sharing
+- Online user guide.
+- Instructions inside forms.
+- Help messages and tooltips.
+- Frequently Asked Questions (FAQ).
+- Guidance for resume and cover letter creation.
 
+## 2.8 Functional Requirements
 
-Secure login system
+### FR-01: User Registration and Login
 
+- The system shall allow users to create accounts.
+- The system shall authenticate registered users.
+- The system shall provide password recovery.
+- The system shall protect user sessions.
 
-Modern and responsive UI
+### FR-02: User Profile Management
 
+- Users shall be able to enter personal information.
+- Users shall be able to update education, skills, and experience.
+- The system shall store profile information securely.
+- Users shall be able to manage their saved information.
 
-2.3 User Classes and Characteristics
-a. Students & Fresh Graduates
-Little experience writing resumes
+### FR-03: AI Resume Builder
 
+- The system shall generate resumes using AI.
+- Users shall be able to select resume templates.
+- Users shall be able to edit generated content.
+- The system shall support document downloading in PDF or DOCX formats.
 
-Need quick job-matching support
+### FR-04: AI Cover Letter Generator
 
+- The system shall generate personalized cover letters.
+- Users shall be able to provide job titles and job descriptions.
+- Users shall be able to edit generated letters.
+- The system should provide grammar, tone, and content suggestions.
 
-b. Job Seekers / Professionals
-May have existing resumes to improve
+### FR-05: Job Finder and Recommendation System
 
+- The system shall display available job opportunities.
+- Users shall be able to search for jobs.
+- Users shall be able to filter jobs by location, experience, and employment type.
+- The system should recommend relevant jobs based on user information.
+- Users shall be able to bookmark jobs.
 
-Need advanced templates and suggestions
+### FR-06: Document Download and Sharing
 
+- Users shall be able to download their resumes and cover letters.
+- The system shall maintain document formatting during export.
+- Document sharing may be provided as an optional feature.
 
-c. Admin
-Manages platform data
+## 2.9 Nonfunctional Requirements
 
+| Category | Description |
+|---|---|
+| Performance | Resume and cover letter generation should take less than 5 seconds. Job results should load within 3 seconds. |
+| Reliability | The application should operate consistently and minimize unexpected failures. |
+| Security | User information should be protected through secure authentication and database policies. |
+| Usability | The interface should be simple and understandable. |
+| Scalability | The system should support future growth in users and features. |
+| Availability | The system should remain accessible with minimal downtime. |
+| Compatibility | The application should work across modern browsers and devices. |
+| Maintainability | The code should be modular and easy to update. |
 
-Ensures system performance
+## 2.10 External Interface Requirements
 
+### User Interface
 
-2.4 Operating Environment
-Compatible with Chrome, Firefox, Edge, Safari
+- Clean and modern design.
+- Responsive pages.
+- Simple navigation.
+- Clearly labeled buttons and forms.
+- Consistent layout and visual elements.
 
+### Hardware Interface
 
-Works on desktop, laptop, tablet, and mobile
+The application works on devices that support modern web browsers. A minimum of 2 GB RAM is recommended for smooth usage.
 
+### Software Interface
 
-Requires stable internet connection
+- HTML5
+- CSS3
+- Vanilla JavaScript (ES6+)
+- Supabase
+- Groq API
+- Supabase PostgreSQL
 
+### Communication Interface
 
-Back-end runs on Node.js or Python environment
+- HTTPS communication.
+- JSON-based API requests.
+- Secure communication with external services.
 
+## 2.11 Requirement Elicitation
 
-2.5 Design & Implementation Constraints
-User data privacy must follow secure storage practices
+Requirement elicitation was performed to understand the needs and expectations of potential JobBuddy users.
 
+### 2.11.1 Techniques Used
 
-AI API limits may restrict the number of requests
+**Interviews**
 
+Short discussions were conducted with students, fresh graduates, and job seekers to understand their difficulties in creating resumes and searching for jobs.
 
-Real-time job listings depend on external API availability
+**Questionnaire / Survey**
 
+A questionnaire was prepared to collect information about:
 
-Must use HTTPS for secure communication
+- Previous experience with resume writing.
+- Common job-search difficulties.
+- Expected AI-powered features.
+- Preferred application design and functionality.
 
+**Observation**
 
-2.6 User Documentation
-Online user guide
+Existing resume-building websites and job portals were examined to understand common features and user interaction patterns.
 
+### 2.11.2 MoSCoW Prioritization
 
-Help tooltips inside forms
+| Priority | Requirements |
+|---|---|
+| Must Have | Registration, login, AI resume generation, AI cover letter generation, job recommendations, profile management, document download |
+| Should Have | Multiple templates, job filters, bookmarking, resume editing |
+| Could Have | Multi-language support, dark/light mode, social sharing, resume scoring |
+| Won't Have for Now | Employer dashboard, direct job applications, mobile app, AI interview preparation |
 
+### 2.11.3 Conducting the Elicitation
 
-FAQ page for resume & job search tips
+The process included:
 
+1. Identifying the target users.
+2. Explaining the main purpose of JobBuddy.
+3. Collecting information through discussions and questionnaires.
+4. Organizing the collected information.
+5. Reviewing and validating the requirements.
 
+### 2.11.4 Analysis of Results
 
+The collected information highlighted several common user needs:
 
-2.7 Assumptions and Dependencies
-Users provide truthful information about skills and experience
+- Difficulty creating professionally formatted resumes.
+- Need for quick and personalized cover letters.
+- Time-consuming job-search processes.
+- Preference for simple and understandable interfaces.
 
+These findings helped establish the main features of JobBuddy.
 
-AI APIs and job search APIs remain available
+### 2.11.5 Difficulties Faced
 
+| Difficulty | Description |
+|---|---|
+| Limited User Availability | Some participants were unavailable for discussions. |
+| Unclear Expectations | Some users found it difficult to explain their preferred features. |
+| Diverse Preferences | Different users preferred different resume styles and functionalities. |
+| Technology Understanding | Some participants had limited knowledge of AI-powered applications. |
+| Incomplete Survey Responses | Some questionnaire responses were incomplete. |
 
-Internet connection is required for all features
+## 2.12 Requirement Analysis and Negotiation
 
+Requirement analysis was performed to organize, prioritize, and finalize the collected requirements based on user needs and project feasibility.
 
-Browsers must support HTML5 and JavaScript
+### SMART Objectives
 
+| Element | Objective |
+|---|---|
+| Specific | Generate AI-powered resumes, cover letters, and job recommendations. |
+| Measurable | Target resume and cover letter generation within 5 seconds and job results within 3 seconds. |
+| Achievable | Use HTML, CSS, JavaScript, Supabase, and available AI services. |
+| Relevant | Address common difficulties in resume preparation and job searching. |
+| Time-bound | Complete the core functionalities within the project semester. |
 
-3. Functional Requirement
-The functional requirements describe what the system should do — the main features and actions that the application will perform.
-3.1 User Registration & Login
-Users must be able to create an account using an email address, phone number, or social media login.
+### Final MoSCoW Consensus
 
+The team agreed to prioritize the core functionalities first. Optional enhancements and advanced features were kept for future development.
 
-Users can log in securely using their credentials.
+### Requirement Classifications
 
+**Functional Requirements:** Account management, profile editing, resume generation, cover letter generation, job searching, and document downloading.
 
-The system should allow users to reset their password if they forget it.
+**Nonfunctional Requirements:** Performance, security, usability, scalability, reliability, and availability.
 
+**Technical Requirements:** Browser compatibility, frontend technologies, Supabase integration, and Groq API integration.
 
-3.2. User Profile Management
-Users can enter and update personal information such as name, contact details, education, skills, and work experience.
+**Business Requirements:** Reduce job preparation time and improve access to professional job application tools.
 
+**Stakeholder Requirements:** Users need a simple and efficient platform, instructors expect a functional software project, and developers require clear and manageable requirements.
 
-The system should save and store user data securely.
+---
 
+# 3. Software Design Specification (SDS)
 
-Users can edit or delete their profile details anytime.
+The Software Design Specification explains the structure and design of JobBuddy. It describes the system's interactions, processes, data flow, and internal organization.
 
+## 3.1 UML Use Case Diagram
 
-3.3. AI Resume Builder
-The system should automatically generate a professional resume based on the user’s details.
+The UML Use Case Diagram represents the interactions between different actors and the functionalities available in JobBuddy.
 
+**Main Actors:**
 
-Users can choose from different templates and formats.
+- Visitor
+- Registered User
+- Administrator
+- AI Service
+- Email Service
+- Job Search Service
 
+**Main Use Cases:**
 
-The system should allow users to edit and customize the resume text and layout before saving.
+- Register Account
+- Log In
+- Reset Password
+- Manage Profile
+- Generate Resume
+- Edit Resume
+- Select Resume Template
+- Generate Cover Letter
+- Improve Cover Letter
+- Search Jobs
+- View Job Recommendations
+- Bookmark Jobs
+- Download Documents
+- Share Documents
+- Log Out
+- Manage Platform Data
 
+**Figure: UML Use Case Diagram**
 
-Users can download the final resume in formats like PDF or Word.
+![UML Use Case Diagram](images/use-case-diagram.png)
 
+## 3.2 State Diagram
 
-3.4. AI Cover Letter Generator
-The system should create a personalized cover letter based on the user’s profile and selected job title.
+The State Diagram illustrates how an object changes its state in response to different events.
 
+The project uses state diagrams to represent important system processes and their possible transitions.
 
-Users can review and modify the content before saving or downloading.
+**Figure: State Diagram**
 
+![State Diagram](images/state-diagram.png)
 
-The system should provide suggestions to improve grammar, tone, and structure.
+## 3.3 Data Flow Diagram
 
+The Data Flow Diagram (DFD) represents how information moves between users, the JobBuddy application, and external services.
 
-3.5. Job Finder and Recommendation System
-The system should display a list of job openings that match the user’s profile, skills, and preferences.
+**Level 0 DFD:**
 
+The main process is JobBuddy, which receives information from users and interacts with external services to generate documents and provide job-related information.
 
-Users should be able to filter jobs by location, experience level, and type of employment.
+**Figure: Level 0 DFD Diagram**
 
+![Level 0 DFD](images/dfd-level-0.png)
 
-The system should allow users to save or bookmark interesting job posts.
+## 3.4 Use Case Narratives
 
+The following use case narratives describe the main interactions between users and the JobBuddy system.
 
-3.6. Download and Sharing Options
-Users should be able to download their resume and cover letter.
+### UC-01: Register Account
 
+| Field | Description |
+|---|---|
+| Actor | Visitor |
+| Supporting Actor | Email Verification Service |
+| Precondition | Visitor can access the platform and has an active email address. |
+| Trigger | Visitor clicks Register. |
 
-The system should allow users to share their documents directly through email or social media (optional feature).
-4. System Features
-4.1 User Registration & Login
-4.1.1 Description and Priority
-High priority. Users must log in to save their resumes and job preferences.
-4.1.2 Stimulus/Response Sequences
-User enters email → System sends verification
+**Main Success Scenario**
 
+1. The platform displays the registration form.
+2. The visitor enters their name, email, and password.
+3. The platform validates the information.
+4. A new account is created.
+5. A verification email is sent.
+6. The visitor verifies the email and signs in.
 
-User logs in → Dashboard appears
+**Alternative Flows**
 
+- Invalid information displays an error.
+- An existing email redirects the visitor to login.
+- Failed verification email delivery allows another attempt.
 
-User forgets password → System sends reset link
+**Postcondition:** The account becomes available after successful verification.
 
+### UC-02: Log In
 
-4.1.3 Functional Requirements
-The system shall allow users to register using email or social login.
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | Authentication Service |
+| Precondition | The user has an existing account. |
+| Trigger | User selects Log In. |
 
+**Main Success Scenario**
 
-The system shall authenticate users securely.
+1. The login page appears.
+2. The user enters their email and password.
+3. The system validates the credentials.
+4. Authentication is completed.
+5. The user dashboard appears.
 
+**Alternative Flows**
 
-The system shall provide password recovery.
-4.2 User Profile Management
-4.2.1 Description and Priority
-High priority. The profile is the main input for resume and cover letter generation.
-4.2.2 Stimulus/Response Sequences
-User updates education → Resume builder uses updated info
+- Incorrect credentials display an error.
+- Unverified accounts are prompted to verify their email.
+- Forgotten passwords can be recovered.
 
+**Postcondition:** The user is authenticated and can access available features.
 
-User edits skills → Job recommendations refine
+### UC-03: Reset Password
 
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | Email Service |
+| Precondition | User has access to their registered email. |
+| Trigger | User selects Forgot Password. |
 
-4.2.3 Functional Requirements
-The system shall allow users to enter/edit personal information.
+**Main Success Scenario**
 
+1. The password recovery page appears.
+2. The user submits their registered email.
+3. A password reset link is sent.
+4. The user opens the link.
+5. A new password is entered.
+6. The system saves the new password.
 
-The system shall securely store all profile data.
+**Alternative Flows**
 
+- Unknown email addresses display an appropriate message.
+- Failed email delivery allows another attempt.
+- Expired links require a new reset request.
 
-The system shall allow users to delete their information.
-4.3 AI Resume Builder
-4.3.1 Description and Priority
-Critical features. Generates a professional resume automatically.
-4.3.2 Stimulus/Response Sequences
-User inputs profile → System creates resume draft
+**Postcondition:** The user can log in with the new password.
 
+### UC-04: Manage User Profile
 
-User selects template → System regenerates layout
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Precondition | User is logged in. |
+| Trigger | User opens the profile page. |
 
+**Main Success Scenario**
 
+1. The platform displays existing profile information.
+2. The user edits personal details.
+3. Education, skills, and employment history are updated.
+4. The user saves the changes.
+5. The system validates and stores the information.
+6. Updated details appear on the profile page.
 
+**Alternative Flows**
 
+- Missing required fields display validation messages.
+- Invalid details are rejected.
+- Database errors allow the user to retry.
 
-4.3.3 Functional Requirements
-The system shall generate AI-based resumes.
+**Postcondition:** Updated profile information is available for other features.
 
+### UC-05: Generate Resume Using AI
 
-The system shall provide multiple downloadable templates.
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | AI Service |
+| Precondition | User is logged in and has provided relevant information. |
+| Trigger | User selects Generate Resume. |
 
+**Main Success Scenario**
 
-The system shall allow editing of the generated resume.
+1. The resume builder page opens.
+2. Profile information is loaded.
+3. The user reviews and updates the information.
+4. The user starts generation.
+5. The application sends the information to the AI service.
+6. The AI service generates a resume draft.
+7. The draft is displayed for review.
 
+**Alternative Flows**
 
-The system shall allow downloading in PDF or DOCX format.
-4.4 AI Cover Letter Generator
-4.4.1 Description and Priority
-High priority. Generates personalized cover letters for job roles.
-4.4.2 Stimulus/Response Sequences
-User enters job title → System generates tailored cover letter
+- Missing profile details require additional input.
+- AI service failures display an error.
+- Users can manually correct incomplete generated content.
 
+**Postcondition:** A resume draft is available for editing.
 
-User edits → System updates preview
+### UC-06: Edit Resume and Select Template
 
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Precondition | A resume draft already exists. |
+| Trigger | User opens the resume editor. |
 
-4.4.3 Functional Requirements
-The system shall generate a customized cover letter using AI.
+**Main Success Scenario**
 
+1. The saved resume is displayed.
+2. The user edits the content.
+3. A template is selected.
+4. The application applies the selected layout.
+5. The user reviews the preview.
+6. The updated resume is saved.
 
-The system shall allow users to edit and download letters.
+**Alternative Flows**
 
+- Invalid content requires correction.
+- A failed template load keeps the existing design.
+- Saving errors display a notification.
 
-The system shall offer grammar and tone suggestions.
-4.5 Job Finder & Recommendation System
-4.5.1 Description and Priority
-High priority. Helps users discover jobs that fit their profile.
-4.5.2 Stimulus/Response Sequences
-User sets job preference → System fetches job listings
+**Postcondition:** The updated resume is saved.
 
+### UC-07: Generate Cover Letter Using AI
 
-User bookmarks job → System saves it in user account
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | AI Service |
+| Precondition | User has supplied relevant profile information. |
+| Trigger | User selects Generate Cover Letter. |
 
+**Main Success Scenario**
 
+1. The cover letter page opens.
+2. The user enters the job title and job details.
+3. The application collects relevant profile information.
+4. The user requests generation.
+5. The information is sent to the AI service.
+6. The AI generates a personalized letter.
+7. The generated letter appears on screen.
 
+**Alternative Flows**
 
-4.5.3 Functional Requirements
-The system shall display job postings matching user skills.
+- Missing job information requires additional input.
+- AI service failures display an error.
+- Users can modify job details and generate again.
 
+**Postcondition:** A personalized cover letter draft is available.
 
-The system shall allow filtering by location, experience, and job type.
+### UC-08: Edit and Improve Cover Letter
 
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | AI Service |
+| Precondition | A cover letter draft exists. |
+| Trigger | User opens the cover letter editor. |
 
-The system shall allow users to save/bookmark jobs.
+**Main Success Scenario**
 
+1. The current letter is displayed.
+2. The user edits the content.
+3. The user requests grammar, tone, or structure improvements.
+4. The application sends the text to the AI service.
+5. Improvement suggestions are generated.
+6. Suggestions are displayed.
+7. The user reviews and saves the final version.
 
-The system shall refresh the job list regularly.
-5. External Interface Requirements
-5.1 User Interfaces
-Clean, simple, modern UI
+**Alternative Flows**
 
+- Empty text requires user input.
+- AI service failure displays an error.
+- The original text remains unchanged if suggestions are rejected.
 
-Responsive layout for mobile and desktop
+**Postcondition:** The revised cover letter is saved.
 
+### UC-09: Search and Filter Jobs
 
-Easy navigation between Resume, Cover Letter, and Job Finder pages
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | Job Search API |
+| Precondition | User is logged in and the job service is available. |
+| Trigger | User opens Job Finder. |
 
+**Main Success Scenario**
 
-Clear buttons and form fields with hints
+1. The job search page appears.
+2. The user enters keywords.
+3. Location, experience, and employment filters are selected.
+4. The application sends the search request.
+5. The job service returns matching vacancies.
+6. Results are displayed.
 
+**Alternative Flows**
 
-5.2 Hardware Interfaces
-Runs on any device with a modern browser
+- Missing search details may display general listings or request keywords.
+- Service failures display an error.
+- No matching results display an appropriate message.
 
+**Postcondition:** The user can view matching job opportunities.
 
-Minimum 2GB RAM recommended for smooth usage
+### UC-10: View Job Recommendations
 
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | Job Search API |
+| Precondition | User has entered profile information or skills. |
+| Trigger | User opens Recommended Jobs. |
 
-5.3 Software Interfaces
-Front-end: HTML, CSS, JS
+**Main Success Scenario**
 
+1. The recommendation page opens.
+2. The system reviews user skills and preferences.
+3. Relevant job listings are retrieved.
+4. User information is compared with job requirements.
+5. Suitable jobs are displayed.
+6. The user reviews the recommendations.
 
-Back-end: Node.js/Python
+**Alternative Flows**
 
+- Incomplete profiles require updates.
+- Unavailable job services display an error.
+- No suitable vacancies encourage users to adjust their preferences.
 
-AI model API for resume/letter generation
+**Postcondition:** Relevant job recommendations are displayed.
 
+### UC-11: Bookmark or Remove Saved Job
 
-Job search API for fetching listings
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Precondition | User is logged in and job listings are available. |
+| Trigger | User clicks the bookmark control. |
 
+**Main Success Scenario**
 
+1. Job listings are displayed.
+2. The user selects a job.
+3. The system saves it to the user's account.
+4. A confirmation message appears.
+5. The user can later remove the saved job.
 
+**Alternative Flows**
 
-5.4 Communication Interfaces
-HTTPS protocol
+- Existing bookmarks can be removed.
+- Database errors display an appropriate message.
 
+**Postcondition:** The job is added to or removed from the saved list.
 
-Encrypted data transfer
+### UC-12: Download Resume or Cover Letter
 
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Precondition | A saved document exists. |
+| Trigger | User clicks Download. |
 
-API communication via JSON
+**Main Success Scenario**
 
-6. Nonfunctional Requirements
-6.1 Performance Requirements
-Resume and cover letter generation should take less than 5 seconds.
+1. The selected document opens.
+2. The user chooses PDF or DOCX.
+3. The system prepares the document.
+4. A file is generated.
+5. The file is downloaded.
 
+**Alternative Flows**
 
-Job results should load within 3 seconds.
+- Missing documents require creation first.
+- Unsupported formats require another selection.
+- Export errors allow another attempt.
 
+**Postcondition:** The document is downloaded successfully.
 
-The system should support multiple users simultaneously.
+### UC-13: Share Resume or Cover Letter
 
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Supporting Actor | Email or Sharing Service |
+| Precondition | A saved document exists. |
+| Trigger | User selects Share. |
 
-6.2 Safety Requirements
-Data backups must be done regularly.
+**Main Success Scenario**
 
+1. Available sharing methods are displayed.
+2. The user selects a method.
+3. Recipient information is provided.
+4. The application prepares the document or link.
+5. The document is shared.
+6. A confirmation message appears.
 
-The system must prevent accidental data loss.
+**Alternative Flows**
 
+- Incorrect recipient details require correction.
+- Document preparation failures display an error.
+- Failed sharing allows another attempt.
 
-6.3 Security Requirements
-User data must be stored securely with encryption.
+**Postcondition:** The document is shared if the feature is enabled.
 
+### UC-14: Log Out
 
-The system must protect against unauthorized access.
+| Field | Description |
+|---|---|
+| Actor | Registered User |
+| Precondition | User is authenticated. |
+| Trigger | User clicks Log Out. |
 
+**Main Success Scenario**
 
-Passwords must be hashed.
+1. The user selects Log Out.
+2. The current session is closed.
+3. Authentication data is cleared.
+4. The login page appears.
 
+**Alternative Flow:** If logout fails, the user is notified and can retry.
 
+**Postcondition:** The user is signed out.
 
+### UC-15: Manage Platform Data
 
+| Field | Description |
+|---|---|
+| Actor | Administrator |
+| Precondition | Administrator has valid permissions. |
+| Trigger | Administrator opens the management area. |
 
-6.4 Software Quality Attributes
-1. Performance
-The system should work fast and smoothly. It must load resumes, cover letters, and job results within a few seconds and handle many users at once.
-2. Reliability
-The system should run without errors or crashes. Data must be backed up regularly to avoid loss.
-3. Security
-User information should be kept safe using encryption. Only authorized users can access their accounts, and the system should protect against hacking or data leaks.
-4. Usability
-The application should be easy to use and understand. The design must be clear and simple for all users, even beginners.
-5. Scalability
-The system should be able to grow and handle more users and data in the future.
-6. Availability
-The system should be available all the time (24/7) with very little downtime.
-7. Compatibility
-The application should work properly on different browsers and devices, including mobile phones and computers.
-8. Maintainability
-The system should be easy to update, fix, and improve whenever needed.
+**Main Success Scenario**
 
+1. The system checks administrator permissions.
+2. Available management options are displayed.
+3. The administrator selects a task.
+4. Required information is updated.
+5. The system validates and saves the changes.
+6. A confirmation message appears.
 
-7. Other Requirements
-(Optional)
-Light/dark mode
+**Alternative Flows**
 
+- Unauthorized users are denied access.
+- Invalid information requires correction.
+- Database failures display an error.
 
-Multi-language support
+**Postcondition:** Authorized platform information is updated.
 
+---
 
-Export data backup
-8. Requirement Elicitation
-This section explains how the requirements for the AI-Powered Resume & Cover Letter Builder and Job Finder were gathered. The goal of requirement elicitation is to understand what users need, what the system should do, and what features have the highest priority.
-8.1 Techniques Used
-To gather requirements for this project, a combination of simple and effective elicitation techniques was used:
-8.1.1. Interviews
-Short discussions were held with students, fresh graduates, and job seekers to understand the common challenges they face when creating resumes and searching for jobs.
-8.1.2. Questionnaire/Survey
-A small questionnaire was prepared that asked users about:
-Their experience writing resumes
+# 4. System Architecture
 
+## 4.1 Architectural Pattern
 
-The difficulties they face in job searching
+JobBuddy follows a **Modular Client-Side Architecture with a Service-Based Layered Structure**.
 
+This architecture separates the application into different modules, with each module responsible for a specific functionality. It improves code organization, maintainability, and reusability.
 
-What features they expect from an AI system
+The application uses:
 
+- HTML5 for page structure.
+- CSS3 for styling.
+- Vanilla JavaScript (ES6+) for application logic.
+- Supabase for authentication and database management.
+- Groq API for AI-powered content generation.
 
-8.1.3. Observation
-Existing resume-building websites and job portals were examined to understand common 
-8.2 Preparation: MoSCoW Prioritization
-Before finalizing requirements, the MoSCoW method was used to categorize features:
-M – Must Have (Critical Features)
-User registration/login
+Instead of keeping all functionality in one large JavaScript file, the application separates authentication, resume building, cover letter generation, and job searching into individual modules.
 
+## 4.2 Architecture Structure
 
-AI resume generation
+The architecture consists of four main layers.
 
+### 1. Presentation Layer
 
-AI cover letter generation
+This layer represents the user interface.
 
+**Main Components:**
 
-Job recommendation system
+| File | Responsibility |
+|---|---|
+| `index.html` | Home page |
+| `login.html` | Login and registration |
+| `resume.html` | Resume builder interface |
+| `cover.html` | Cover letter interface |
+| `jobs.html` | Job search interface |
+| `styles.css` | Application styling |
 
+### 2. Application Logic Layer
 
-Profile editing
+This layer manages user interactions and application operations.
 
+| Module | Responsibility |
+|---|---|
+| `auth.js` | Registration and login |
+| `auth-guard.js` | Authentication checks |
+| `resume-builder.js` | Resume creation, editing, and saving |
+| `cover-letter.js` | Cover letter generation and editing |
+| `jobs.js` | Job searching, filtering, and bookmarking |
 
-Document download (PDF/DOCX)
+### 3. Service Integration Layer
 
+This layer connects the application with external services.
 
-S – Should Have (Important but not critical)
-Multiple resume templates
+| Module | Responsibility |
+|---|---|
+| `supabase-client.js` | Supabase authentication and database operations |
+| `groq-client.js` | Groq API communication and AI content generation |
 
+### 4. Data Management Layer
 
-Job filters (location, experience level)
+Supabase PostgreSQL is used to store and manage application information.
 
+The main database tables include:
 
-Bookmark/save jobs
+| Table | Stored Information |
+|---|---|
+| `resumes` | Personal information, education, experience, skills, projects, and certifications |
+| `cover_letters` | Generated and edited cover letters |
+| `saved_jobs` | Bookmarked job postings and application-related statuses |
 
+## 4.3 Architectural Diagram
 
-Resume editing interface
+The following diagram represents the communication between the main architectural layers.
 
+**Figure: JobBuddy Architecture Flow Diagram**
 
-C – Could Have (Nice additions)
-Multi-language resume generation
+![JobBuddy Architecture](images/architecture-diagram.png)
 
+## 4.4 Rationale for Selecting This Architecture
 
-Dark/light mode
+The team selected this architecture for the following reasons:
 
+**Modularity:** Each major functionality is maintained separately.
 
-Social media document sharing
+**Maintainability:** Individual modules can be updated without affecting the entire application.
 
+**Reusability:** Shared service modules can be used by different features.
 
-Resume score or feedback
+**Scalability:** New functionalities can be added in the future.
 
+**Separation of Responsibilities:** User interface, application logic, external services, and database operations are organized into separate layers.
 
-W – Won’t Have for Now (Future scope)
-Employer dashboard
+**Development Simplicity:** Vanilla JavaScript and Supabase reduce the need for a complex backend framework.
 
+## 4.5 Implementation
 
-Direct job application submission
+The architecture is implemented using separate HTML, CSS, and JavaScript files.
 
+The application works through the following process:
 
-Mobile app version
+1. The presentation layer displays the available features.
+2. Users authenticate before accessing protected pages.
+3. Application modules manage user interactions.
+4. AI-related requests are handled through `groq-client.js`.
+5. Groq API generates resume summaries, optimizes content, and creates personalized cover letters.
+6. Database operations are handled through `supabase-client.js`.
+7. Supabase PostgreSQL stores resumes, cover letters, and saved jobs.
+8. Row Level Security (RLS) policies help protect users' personal records.
 
+Local storage is also used as a fallback for certain resume-related operations when a user is not signed in.
 
-AI interview preparation module
+---
 
+# 5. Coding Standards and Guidelines
 
-This prioritization helped focus development on essential features first.
-8.3 Conducting the Elicitation
-The elicitation process was carried out in simple steps:
-Identifying Users:
- Target users were selected, mainly students, fresh graduates, and job seekers.
+Coding standards help developers write clean, readable, consistent, and maintainable code.
 
+JobBuddy follows a modular coding approach using HTML5, CSS3, and Vanilla JavaScript (ES6+).
 
-Explaining the System Goal:
- A brief explanation of what the system aims to do was given so users could provide focused feedback.
+## 5.1 Meaningful Naming Conventions
 
+- `camelCase` is used for variables and functions.
+- `PascalCase` is used for class names.
+- Descriptive names are preferred over unclear abbreviations.
 
-Collecting Requirements:
- Interviews and surveys were conducted to gather both functional and non-functional needs.
+## 5.2 Modular Code Structure
 
+The application is divided into separate JavaScript files.
 
-Documenting Inputs:
- All responses were written down and organized based on themes such as resume creation, job search, and user interface.
+Examples:
 
+```text
+auth.js
+auth-guard.js
+resume-builder.js
+cover-letter.js
+jobs.js
+supabase-client.js
+groq-client.js
+```
 
-Validating Requirements:
- The collected requirements were summarized and shown to a few participants for confirmation to ensure accuracy.
+Each module handles a specific responsibility.
 
+## 5.3 Consistent Code Formatting
 
-8.4 Analysis of the Results
-After collecting user inputs, the following patterns were identified:
-Key User Needs
-Most users struggle to create a well-formatted resume.
+- Maintain consistent indentation.
+- Use proper spacing.
+- Keep related statements together.
+- Avoid unnecessary code.
+- Follow consistent brace formatting.
 
+## 5.4 Input Validation
 
-Many want a quick and easy way to generate cover letters.
+User input should be validated before processing.
 
+Required fields must not be empty, and unnecessary spaces should be removed using:
 
-Job search is time-consuming, so automated recommendations are highly valued.
+```javascript
+input.trim();
+```
 
+## 5.5 Error Handling
 
-Users prefer a simple, clean design without too many complicated steps.
+The application uses `try...catch` blocks to handle errors during asynchronous operations, especially when communicating with Supabase and external APIs.
 
+Example:
 
-Translated System Requirements
-Based on user inputs, requirements such as AI generation, profile management, job matching, and template selection became core features.
- Performance, security, and usability requirements were also identified from general user expectations.
+```javascript
+try {
+    // Perform an asynchronous operation
+} catch (error) {
+    console.error("An error occurred:", error);
+}
+```
 
-8.5 Difficulties Faced During Requirement Elicitation
-8.5.1. Limited User Availability
-Some participants were busy or unavailable, making it difficult to gather a large amount of feedback.
-8.5.2. Unclear Expectations
-Some users could not clearly express what kind of resume improvements or job search features they wanted, which required extra explanation.
-8.5.3. Diverse Preferences
-Different users wanted different styles of resumes or features, making it challenging to create a set of common requirements.
-8.5.4. Technology Understanding
-Some participants did not fully understand how AI generation works, so expectations sometimes became unrealistic.
-8.5.5. Incomplete Survey Responses
-A few survey forms were partially filled, which reduced the quality of some responses
-9. Requirement Analysis and Negotiation
-The requirement analysis and negotiation process ensures that all gathered requirements are well understood, clearly defined, and agreed upon by all stakeholders. This step helps refine the initial requirements and confirm what will be included in the final system based on feasibility, priority, and user needs.
-9.1 SMART Objectives
-To ensure the project's goals are clear and achievable, the main system objectives were converted into SMART objectives:
-S – Specific
-The system will allow users to create AI-generated resumes, generate job-specific cover letters, and receive job recommendations based on their skills and preferences.
-M – Measurable
-The system should generate a complete resume or cover letter in less than 5 seconds, and job recommendations should load in under 3 seconds.
-A – Achievable
-The project uses realistic technologies such as HTML, CSS, JS, Node.js/Python, and available AI APIs, making the objectives technically achievable within the project timeline.
-R – Relevant
-These objectives directly address the problems identified during the requirement elicitation phase: difficulty writing resumes, lack of quality cover letters, and time-consuming job searches.
+## 5.6 Avoiding Hard-Coded Credentials
 
-T – Time-bound
-The core features (resume builder, cover letter generator, job finder) should be completed within the project semester, with optional features planned for future updates.
-9.2 MoSCoW Consensus
-After analyzing all collected requirements, stakeholders agreed on the final MoSCoW priority list.
-M – Must Have (Mandatory Features)
-These features are essential for project completion and form the core functionality:
-Secure user registration and login
+- Keep configuration values separate from application logic.
+- Never expose private API credentials in publicly accessible frontend code.
+- Avoid uploading private configuration files to GitHub.
+- Use `.gitignore` to exclude sensitive files.
 
+## 5.7 Proper Use of Comments
 
-User profile creation and editing
+Comments should explain important or complex code sections to help team members understand the application's logic.
 
+---
 
-AI resume generation
+# 6. Source Code Documentation Tool
 
+## 6.1 JSDoc
 
-AI cover letter generation
+JSDoc is selected as the source code documentation tool for JobBuddy because the application is developed using JavaScript.
 
+JSDoc generates HTML documentation from specially formatted comments written in JavaScript source files.
 
-Job search and recommendation
+It can document:
 
+- Functions
+- Classes
+- Parameters
+- Return values
+- Asynchronous methods
+- Usage examples
 
-Resume and cover letter download (PDF/DOCX)
+## 6.2 Installation and Setup
 
+**Step 1:** Install Node.js and npm.
 
-S – Should Have (Important but not essential)
-These improve user experience and system usefulness:
-Multiple resume templates
+**Step 2:** Open the terminal inside the project directory.
 
+**Step 3:** Initialize the project.
 
-Job filters (location, experience level)
-
-
-Bookmarking and saving jobs
-
-
-Editing generated resume text
-
-
-C – Could Have (Optional enhancements)
-Nice-to-have features that can be added later:
-Theme support (dark/light mode)
-
-
-Multi-language resume/letter generation
-
-
-Sharing via email or social platforms
-
-
-Resume rating or suggestion improvements
-
-
-W – Won’t Have for Now (Excluded features)
-Not included in the current project but possible for future versions:
-Employer-side dashboard
-
-
-Direct job application submission
-
-
-Mobile app version
-
-
-AI interview preparation module
-
-
-This consensus ensures that the project focuses on core functions first while keeping room for future improvements.
-9.3 Requirement Classifications
-To better organize system requirements, they were classified into different categories:
-9.3.1. Functional Requirements
-These describe what the system must do:
-Create user accounts and manage profiles
-
-
-Generate resumes and cover letters using AI
-
-
-Provide job recommendations
-
-
-Allow users to download and save documents
-
-
-9.3.2. Nonfunctional Requirements
-These describe how the system should perform:
-Performance: AI generation under 5 seconds
-
-
-Security: Encrypted storage, secure authentication
-
-
-Usability: Simple, clean, user-friendly interface
-
-
-Scalability: Handle growing user numbers
-
-
-Reliability: Minimal downtime
-
-
-9.3.3. Technical Requirements
-Browser support (Chrome, Edge, Firefox, Safari)
-
-
-Backend running on Node.js/Python
-
-
-Integration with AI and job APIs
-
-
-Responsive UI for desktop and mobile
-
-
-9.3.4. Business Requirements
-Improve job seekers’ ability to create professional applications
-
-
-Reduce the time required for job searching
-
-
-Provide an easy platform for students and fresh graduates
-
-
-9.3.5. Stakeholder Requirements
-Users want simple design and fast document generation
-
-
-Instructors want a functional, technically sound project
-
-
-Developers require clear, organized, and feasible requirements
-
-
-Software Design Specification (SDS)
-UML Use Case Diagram
-
-Figure: UML Use Case Diagram
-State Diagram
-
-Figure: State Diagram
-DFD Diagram
-
-Figure: Level 0 DFD Diagram
-Use Case Narratives
-UC-01: Register Account
-Use case
-UC-01 Register Account
-Actors
-Main actor: Visitor who wants to register; Supporting actor: Email verification service
-Precondition
-The visitor can open the platform and has an active email address.
-Trigger
-The visitor clicks “Register.”
-Main success scenario
-1. The platform opens the sign-up form.
-2. The visitor fills in their name, email address, and password.
-3. The platform checks the submitted details.
-4. If the details are valid, an account is created.
-5. A verification link is sent to the supplied email address.
-6. The visitor follows the link to verify the address and then signs in.
-Alternate flows
-3a. If any details are incorrect, the platform explains what needs to be fixed.
-3b. If the email is already in use, the visitor is directed to the login page.
-5a. If the verification message cannot be sent, the visitor can try again.
-Postcondition
-After email verification, the new account can be used.
-Non-functional
-Passwords need secure storage, and the sign-up process should finish without unnecessary delay.
-
- 
-
-
-
-UC-02: Log In
-Use case
-UC-02 Log In
-Actors
-Main actor: Registered user; Supporting actor: Authentication service
-Precondition
-The user already has an account on the platform.
-Trigger
-The user chooses “Log In.”
-Main success scenario
-1. The platform opens the login screen.
-2. The user enters their registered email and password.
-3. The platform checks the login details.
-4. If they are correct, the user is authenticated.
-5. The user's dashboard appears.
-Alternate flows
-3a. If the login details do not match, an error message appears.
-3b. If the email has not been verified, the user is prompted to verify it.
-3c. If the user cannot remember the password, they can choose “Forgot Password.”
-Postcondition
-The user has signed in and can use the platform's available features.
-Non-functional
-Login details must be protected during transmission, and the platform must block unauthorized access.
-
-UC-03: Reset Password
-Use case
-UC-03 Reset Password
-Actors
-Main actor: Registered user; Supporting actor: Email service
-Precondition
-The user has an account and can access the email address linked to it.
-Trigger
-The user clicks “Forgot Password.”
-Main success scenario
-1. The platform opens the password recovery page.
-2. The user submits their registered email address.
-3. A password reset link is sent to that address.
-4. The user opens the link in the email.
-5. The user chooses a replacement password.
-6. The platform saves the new password and shows a confirmation.
-Alternate flows
-2a. If the email address is not linked to an account, the platform displays a message.
-3a. If the reset email does not arrive, the user can request another attempt.
-4a. If the link has expired, the user must request a fresh one.
-Postcondition
-The user can sign in with the replacement password.
-Non-functional
-Reset links should expire after a set period and must be protected from use by anyone other than the account holder.
-
- 
-
-
-
-UC-04: Manage User Profile
-Use case
-UC-04 Manage User Profile
-Actors
-Main actor: Registered user
-Precondition
-The user is currently signed in.
-Trigger
-The user opens their profile page.
-Main success scenario
-1. The platform shows the user's current profile details.
-2. The user adds or changes personal information.
-3. The user fills in education, skills, and employment history as needed.
-4. The user saves the updated details.
-5. The platform checks the information and stores it.
-6. The revised profile is displayed.
-Alternate flows
-2a. If required fields are left blank, the platform asks the user to complete them.
-4a. If the submitted details are not valid, an error message is shown.
-5a. If the changes cannot be saved, the user is asked to try again.
-Postcondition
-The latest profile details are stored and can be used to create resumes and suggest jobs.
-Non-functional
-Profile details must be kept private and shown only to users with permission.
-
-UC-05: Generate Resume Using AI
-Use case
-UC-05 Generate Resume Using AI
-Actors
-Main actor: Registered user; Supporting actor: AI service
-Precondition
-The user is signed in and has entered the information needed for the task.
-Trigger
-The user chooses “Generate Resume.”
-Main success scenario
-1. The platform opens the resume-building page.
-2. It loads the details saved in the user's profile.
-3. The user checks the information and adds anything important that is missing.
-4. The user starts the resume-generation process.
-5. The platform sends the relevant details to the AI service.
-6. The AI service prepares a resume draft.
-7. The draft is shown to the user for review.
-Alternate flows
-2a. If the profile lacks important details, the platform asks the user to fill them in.
-5a. If the AI service is unavailable, an error appears and the user can try again later.
-6a. If the draft leaves out information, the user can revise it manually.
-Postcondition
-A first draft of the resume is ready for the user to check and edit.
-Non-functional
-The resume should be generated promptly, and the user's personal details must be handled safely.
-
- 
-
-
-
-
-UC-06: Edit Resume and Select Template
-Use case
-UC-06 Edit Resume and Select Template
-Actors
-Main actor: Registered user
-Precondition
-The user is signed in and has already created a resume draft.
-Trigger
-The user opens the resume editing page.
-Main success scenario
-1. The platform opens the saved resume draft.
-2. The user changes the wording or details as needed.
-3. The user chooses a design template.
-4. The platform applies the selected layout.
-5. The user checks the preview.
-6. The user saves the revised version.
-Alternate flows
-2a. If the content is not accepted, the platform asks the user to correct it.
-3a. If the chosen template will not load, the existing design stays in place.
-6a. If saving does not work, the platform shows an error message.
-Postcondition
-The revised resume is stored using the chosen template.
-Non-functional
-Edits should appear quickly, while the document remains clear and well-formatted.
-
-
-UC-07: Generate Cover Letter Using AI
-Use case
-UC-07 Generate Cover Letter Using AI
-Actors
-Main actor: Registered user; Supporting actor: AI service
-Precondition
-The user is signed in and has supplied relevant profile details.
-Trigger
-The user selects “Generate Cover Letter.”
-Main success scenario
-1. The platform opens the cover letter tool.
-2. The user enters the position title and details about the job.
-3. The platform gathers matching information from the user's profile.
-4. The user asks the platform to create the letter.
-5. The relevant information is passed to the AI service.
-6. The service drafts a letter suited to the position.
-7. The finished draft appears on screen.
-Alternate flows
-2a. If the position title or other required details are missing, the platform asks the user to add them.
-5a. If the AI service fails, the platform reports the problem and offers another attempt.
-6a. If the letter does not fit the role, the user can adjust the details and generate it again.
-Postcondition
-A job-specific cover letter draft is ready to be reviewed.
-Non-functional
-The letter should be easy to read, relevant to the vacancy, and generated without unnecessary delay.
-
- 
-
-
-
-
-UC-08: Edit and Improve Cover Letter
-Use case
-UC-08 Edit and Improve Cover Letter
-Actors
-Main actor: Registered user; Supporting actor: AI service
-Precondition
-The user is signed in and has a cover letter draft.
-Trigger
-The user opens the cover letter editor.
-Main success scenario
-1. The platform displays the current letter.
-2. The user revises the text where necessary.
-3. The user asks for help with grammar, tone, or organization.
-4. The platform sends the text to the AI service.
-5. The service suggests possible improvements.
-6. The suggestions are shown to the user.
-7. The user reviews the changes and saves the final version.
-Alternate flows
-2a. If the text box is empty, the platform asks the user to enter some content.
-4a. If the AI service cannot be reached, an error message is displayed.
-6a. If the user does not want the suggestions, the original letter is kept.
-Postcondition
-The updated letter is saved and can be downloaded.
-Non-functional
-Suggestions should be useful and understandable, and the original text must remain available unless the user replaces it.
-
-UC-09: Search and Filter Jobs
-Use case
-UC-09 Search and Filter Jobs
-Actors
-Main actor: Registered user; Supporting actor: Job search API
-Precondition
-The user is signed in, and the job search service is working.
-Trigger
-The user visits the Job Finder page.
-Main success scenario
-1. The platform shows the job search page.
-2. The user enters keywords or other search details.
-3. The user narrows the results by location, experience level, or job type.
-4. The platform sends the search to the job listings service.
-5. The service returns jobs that match the criteria.
-6. The matching vacancies appear on screen.
-Alternate flows
-2a. If no search details are entered, the platform may show general listings or ask for a keyword.
-4a. If the job service is down, an error message is shown.
-5a. If nothing matches the search, the platform tells the user that no results were found.
-Postcondition
-The user can view vacancies that match their search.
-Non-functional
-Results should appear quickly, and each filter should behave as expected.
-
- 
-
-
-
-
-UC-10: View Job Recommendations
-Use case
-UC-10 View Job Recommendations
-Actors
-Main actor: Registered user; Supporting actor: Job search API
-Precondition
-The user is signed in and has added profile details or skills.
-Trigger
-The user opens the “Recommended Jobs” page.
-Main success scenario
-1. The user visits the recommendations page.
-2. The platform reviews the user's skills, experience, and preferences.
-3. It retrieves relevant vacancies from the job service.
-4. The platform compares the user's profile with each job's requirements.
-5. Jobs that appear suitable are listed as recommendations.
-6. The user looks through the suggested vacancies.
-Alternate flows
-2a. If the profile is missing important details, the platform asks the user to update it.
-3a. If the job service is unavailable, an error message appears.
-5a. If no suitable vacancies are found, the user is encouraged to adjust their preferences.
-Postcondition
-The user receives a list of job suggestions to consider.
-Non-functional
-Suggested jobs should reflect the user's skills and stated preferences.
-
- 
-UC-11: Bookmark or Remove Saved Job
-Use case
-UC-11 Bookmark or Remove Saved Job
-Actors
-Main actor: Registered user
-Precondition
-The user is signed in and job listings can be viewed.
-Trigger
-The user clicks the bookmark control beside a vacancy.
-Main success scenario
-1. The platform displays available vacancies.
-2. The user chooses a job to keep for later.
-3. The platform adds it to the user's saved-job list.
-4. A message confirms that the vacancy has been bookmarked.
-5. The user can revisit the saved list and remove a job whenever needed.
-Alternate flows
-2a. If the vacancy is already saved, the user can remove the bookmark instead.
-3a. If the platform cannot save the job, it displays an error.
-5a. When the user removes a bookmark, the vacancy is taken off the saved list.
-Postcondition
-The vacancy is either added to or removed from the user's saved jobs.
-Non-functional
-Each saved vacancy must be linked to the account that bookmarked it.
-
- 
-
-
-
-
-UC-12: Download Resume or Cover Letter
-Use case
-UC-12 Download Resume or Cover Letter
-Actors
-Main actor: Registered user
-Precondition
-The user is signed in and has saved a resume or cover letter.
-Trigger
-The user clicks “Download.”
-Main success scenario
-1. The platform opens the document the user wants to export.
-2. The user chooses a supported file type, for example PDF or DOCX.
-3. The platform prepares the document for export.
-4. A file is created in the selected format.
-5. The file is downloaded to the user's device.
-Alternate flows
-1a. If there is no saved document, the platform asks the user to create one first.
-3a. If the chosen file type is not supported, the user is asked to select another.
-4a. If the file cannot be created, an error appears and the user can try again.
-Postcondition
-The user receives the document in the chosen supported format.
-Non-functional
-The downloaded file should keep its layout and include the most recently saved version.
-
-UC-13: Share Resume or Cover Letter
-Use case
-UC-13 Share Resume or Cover Letter
-Actors
-Main actor: Registered user; Supporting actor: Email or document-sharing service
-Precondition
-The user is signed in and has a document saved on the platform.
-Trigger
-The user chooses “Share.”
-Main success scenario
-1. The platform shows the available ways to share the document.
-2. The user chooses how to share it.
-3. The user provides the recipient's details or other required information.
-4. The platform prepares the file or a shareable link.
-5. The document or link is sent using the selected method.
-6. A confirmation message is displayed.
-Alternate flows
-3a. If the recipient details are incorrect, the platform asks the user to fix them.
-4a. If the document cannot be prepared, an error is shown.
-5a. If sharing fails, the user can try again.
-Postcondition
-The document is shared, provided the feature is available and enabled.
-Non-functional
-The sharing process must safeguard personal details and prevent access by unintended recipients.
-
- 
-
-
-
-
-
-UC-14: Log Out
-Use case
-UC-14 Log Out
-Actors
-Main actor: Registered user
-Precondition
-The user is currently signed in.
-Trigger
-The user clicks “Log Out.”
-Main success scenario
-1. The user chooses the logout option.
-2. The platform closes the current session.
-3. Session authentication data is cleared.
-4. The user is taken back to the login page.
-Alternate flows
-2a. If the logout request does not complete, the platform notifies the user and lets them try again.
-Postcondition
-The user is signed out and the active session is closed.
-Non-functional
-Session data must be cleared or secured properly so another person cannot access the account after logout.
-
- 
-UC-15: Manage Platform Data
-Use case
-UC-15 Manage Platform Data
-Actors
-Main actor: Platform administrator
-Precondition
-The administrator has a valid account and permission to use the management tools.
-Trigger
-The administrator opens the platform's administration area.
-Main success scenario
-1. The platform checks the administrator's permissions.
-2. It displays the management options available to that account.
-3. The administrator chooses a task.
-4. The administrator changes the required platform information.
-5. The platform checks the changes and saves them.
-6. A message confirms that the update is complete.
-Alternate flows
-1a. If the account does not have administrator rights, access is refused.
-4a. If the entered information is invalid, the platform asks for corrections.
-5a. If the update cannot be saved, an error message is displayed.
-Postcondition
-The requested platform information is updated when the administrator has permission.
-Non-functional
-Management functions must be protected, limited to authorized administrators, and operate reliably.
-
- 
-
-
-
-Architectural Pattern
-Architectural Pattern Applied
-
-The JobBuddy project follows a Modular Client-Side Architecture with a Service-Based Layered Structure. This architecture divides the application into different modules, where each module performs a specific responsibility. It helps organize the source code, makes the application easier to understand, and allows developers to maintain or update individual features without affecting the entire system.
-
-The application is developed using HTML5, CSS3, and Vanilla JavaScript (ES6+) for the frontend. Supabase is used for authentication and database management, while the Groq API provides AI-powered features such as resume generation, content optimization, and cover-letter generation.
-
-Instead of keeping all functionalities in one large JavaScript file, JobBuddy separates its functionality into different modules, such as authentication, resume building, cover-letter generation, and job searching.
-
-Architecture Structure
-The architecture of JobBuddy consists of the following main layers:
-1. Presentation Layer
-This layer represents the user interface of the application. It is developed using HTML5 and CSS3. Users interact with different pages, forms, buttons, and navigation options through this layer.
-Main components include:
-index.html – Home page.
-login.html – User login and registration.
-resume.html – Resume builder interface.
-cover.html – Cover-letter builder interface.
-jobs.html – Job search interface.
-styles.css – Overall design and styling.
-
-
-2. Application Logic Layer
-This layer handles the main operations and user interactions of the application. JavaScript modules are used to manage different functionalities.
-Main modules include:
-auth.js – Handles user registration, login, and authentication-related operations.
-auth-guard.js – Checks whether users are authenticated before accessing protected pages.
-resume-builder.js – Manages resume creation, editing, preview, and saving.
-cover-letter.js – Handles cover-letter creation, editing, and AI generation.
-jobs.js – Manages job searching, filtering, and saved-job interactions.
-3. Service Integration Layer
-This layer connects the application with external services and manages communication with them.
-It contains two important modules:
-supabase-client.js: Handles communication with Supabase for user authentication and database operations.
-groq-client.js: Communicates with the Groq API to generate professional summaries, optimize resume content, and create personalized cover letters.
-4. Data Management Layer
-Supabase PostgreSQL is used to store and manage application data. The database contains three main tables:
-resumes: Stores users' personal information, education, experience, skills, projects, and certifications.
-cover_letters: Stores generated and edited cover letters.
-saved_jobs: Stores bookmarked jobs and their application statuses.
-Architectural Diagram
-The following diagram represents how the different components of JobBuddy communicate with each other.
-
-Figure: Architecture Flow Diagram
-Rationale for Selecting This Architecture
-The team selected this architecture for several reasons:
-Modularity: Each major feature is maintained in a separate JavaScript module. This makes the code easier to understand and manage.
-Maintainability: Developers can modify the resume builder, cover-letter generator, or job finder separately without changing the entire application.
-Reusability: Shared service modules, such as supabase-client.js and groq-client.js, can be used by different parts of the application.
-Scalability: New features, such as additional resume templates or more AI functionalities, can be added by creating or extending modules.
-Separation of Responsibilities: The user interface, application logic, external service communication, and data storage have separate responsibilities.
-Development Simplicity: Using Vanilla JavaScript and Supabase reduces the need for a complex backend framework and makes the application suitable for a small web-based project.
-Implementation
-The selected architecture has been implemented by dividing the project into separate HTML, CSS, and JavaScript files.
-When a user opens JobBuddy, the presentation layer displays the available features. After authentication, the user can access the resume builder, cover-letter generator, and job finder.
-When a user generates a resume summary or cover letter, the application logic collects the required information and sends a request through groq-client.js to the Groq API. The generated content is then displayed on the user interface.
-Similarly, when a user saves a resume, cover letter, or job, the application communicates with Supabase through supabase-client.js. Supabase stores the information in the appropriate PostgreSQL table. Row Level Security policies help protect users' personal records.
-The application also includes local storage as a fallback for certain resume-related operations when a user is not signed in.
-Coding Standards and Guidelines
-Coding standards are a set of rules that help developers write clean, readable, consistent, and maintainable code. In the JobBuddy project, we use HTML5, CSS3, and Vanilla JavaScript (ES6+) to develop the application. We follow a modular coding approach to keep different features organized and make the code easier to understand, debug, and update.
-The following coding standards and guidelines describe the conventions used or recommended for the JobBuddy project.
-Meaningful Naming Conventions
-We use meaningful and descriptive names for variables, functions, and classes so that other developers can easily understand their purpose.
-camelCase is used for variables and function names.
-PascalCase is used for class names.
-Names should clearly describe their purpose.
-Modular Code Structure
-We divide the application into separate JavaScript files based on their responsibilities. This makes the project easier to manage and reduces unnecessary mixing of code.
-For example:
-auth.js handles user authentication.
-resume-builder.js manages resume-related operations.
-cover-letter.js handles cover-letter functionality.
-jobs.js manages job-search features.
-supabase-client.js handles Supabase operations.
-groq-client.js manages communication with the Groq AI API.
-Consistent Code Formatting
-We maintain consistent indentation, spacing, and the use of braces to make the code easier to read. Related statements should be grouped together, and unnecessary code should be avoided.
-Input Validation
-User input should be checked before processing or sending it to external services. Required fields should not be empty, and unnecessary spaces should be removed using the trim() method.
-Error Handling
-We use try...catch blocks to handle errors during asynchronous operations, especially when communicating with Supabase or external APIs. This helps prevent unexpected application failures and allows meaningful feedback to be provided.
-Avoiding Hard-Coded Credentials
-Configuration values should be kept separate from application logic. Private API credentials must not be exposed in publicly accessible frontend code or uploaded to GitHub. The .gitignore file should exclude private configuration files.
-Proper Use of Comments
-Comments should explain the purpose of important or complex code sections. They help team members understand the logic and make future maintenance easier.
-
-Source Code Documentation Tool
-Source code documentation helps developers understand how a program works, what each function does, and how different parts of the system are connected. It also makes the project easier to maintain, update, and develop in the future.
-
-For the JobBuddy project, JSDoc is a suitable documentation tool because the application is developed using JavaScript. JSDoc generates HTML documentation from specially written comments in JavaScript source files. It can document functions, classes, parameters, return values, and examples.
-Installation and Setup
-The following steps can be used to install and configure JSDoc for the JobBuddy project:
-Install Node.js and npm on the development computer.
-Open the terminal inside the JobBuddy project folder.
-Initialize the project using the command:
+```bash
 npm init -y
-Install JSDoc as a development dependency:
+```
+
+**Step 4:** Install JSDoc.
+
+```bash
 npm install --save-dev jsdoc
-Add JSDoc comments to important JavaScript classes and functions, especially the shared service methods in supabase-client.js and groq-client.js.
-Create a configuration file named jsdoc.json to define the source files and documentation output folder.
-Generate the documentation using:
+```
+
+**Step 5:** Add JSDoc comments to important JavaScript functions and classes.
+
+**Step 6:** Create a configuration file named `jsdoc.json`.
+
+**Step 7:** Generate documentation.
+
+```bash
 npx jsdoc -c jsdoc.json
-After generation, open docs/index.html in a web browser to view the documentation.
-Documentation Format and Conventions
-JSDoc uses special comment blocks that begin with /** and end with */. These comments are written above functions or classes to explain their purpose and behavior.
-Some commonly used JSDoc tags are:
-@class – Describes a JavaScript class.
-@param – Describes a function parameter.
-@returns – Explains what a function returns.
-@async – Indicates that a function is asynchronous.
-@throws – Describes errors that a function may produce.
-@example – Provides an example of how to use a function.
-UI Design
+```
 
-Figure: Log-In/Sign-Up Page UI
+**Step 8:** Open the generated documentation.
 
-Figure: Home Page UI
+```text
+docs/index.html
+```
 
+## 6.3 Documentation Format
 
-Figure:Resume Builder Page UI
+JSDoc comments begin with `/**` and end with `*/`.
 
-Figure: Cover Letter Page UI
+Example:
 
-Figure: Job Finder Page UI
+```javascript
+/**
+ * Generates a resume using user information.
+ *
+ * @param {Object} userData - User profile information.
+ * @returns {Promise<Object>} Generated resume content.
+ * @async
+ */
+```
 
+### Common JSDoc Tags
 
+| Tag | Purpose |
+|---|---|
+| `@class` | Describes a class |
+| `@param` | Describes function parameters |
+| `@returns` | Explains return values |
+| `@async` | Indicates an asynchronous function |
+| `@throws` | Describes possible errors |
+| `@example` | Provides usage examples |
 
+---
 
+# 7. User Interface Design
 
+JobBuddy uses a clean and modern interface to make the application easy to navigate.
 
-Nielsen's Usability Heuristics
+The interface focuses on simplicity, consistency, and accessibility.
 
-No.
-Usability Heuristic
-Application in JobBuddy
-1
-Visibility of System Status
-Show loading indicators and success or error messages during login, resume generation, saving, and exporting.
-2
-Match Between System and Real World
-Use familiar terms such as Resume, Cover Letter, Saved Jobs, and Application Status.
-3
-User Control and Freedom
-Allow users to edit information, remove saved jobs, cancel actions where possible, and navigate back.
-4
-Consistency and Standards
-Maintain consistent buttons, colors, navigation, forms, and messages across all pages.
-5
-Error Prevention
-Validate required fields, email addresses, passwords, and other inputs before submitting forms.
-6
-Recognition Rather Than Recall
-Provide clear labels, hints, examples, and visible options so users do not need to remember information from previous screens.
-7
-Flexibility and Efficiency of Use
-Make repeated tasks easier, such as editing resume sections, reusing information, and managing saved jobs.
-8
-Aesthetic and Minimalist Design
-Keep pages clean and organized, with proper spacing and clear visual hierarchy.
-9
-Help Users Recognize, Diagnose, and Recover from Errors
-Display understandable error messages for invalid login details, missing configuration, and network failures.
-10
-Help and Documentation
-Provide clear instructions, helpful descriptions, and guidance for using the resume builder, cover-letter generator, and job finder.
+## 7.1 Login and Sign-Up Page
 
+This page allows visitors to create an account or log in using their existing credentials.
 
+![Login and Sign-Up Page](images/login-signup.png)
 
+## 7.2 Home Page
 
+The home page introduces JobBuddy and provides navigation to the main functionalities.
 
+![Home Page](images/home-page.png)
 
-Unit Testing (Test Coverage and Quality)
-Test ID
-Module / function
-Test type
-Input / condition
-Expected result
-UT-01
-Registration validation
-Normal
-Valid name, email, password, matching confirmation
-Sign-up request is attempted.
-UT-02
-Registration validation
-Boundary
-Password length exactly 8 characters
-Accepted by the client-side minimum-length rule.
-UT-03
-Registration validation
-Invalid
-Password shorter than 8 characters
-Validation message appears; no sign-up request.
-UT-04
-Registration validation
-Invalid
-Password and confirmation do not match
-Validation message appears; no sign-up request.
-UT-05
-Login validation
-Invalid
-Email or password is blank
-Validation message appears; no authentication request.
-UT-06
-SupabaseClient.signIn
-Exceptional
-Supabase returns an authentication error
-Method returns success:false and an error message.
-UT-07
-GroqClient generation
-Exceptional
-API returns non-2xx response / network failure
-Error is caught and the user sees a useful failure message.
-UT-08
-Resume form collection
-Boundary
-Optional education/experience lists are empty
-Data collection handles empty arrays without crashing.
-UT-09
-Saved jobs
-Normal
-Authenticated user saves a job
-Database operation returns success and saved job is shown.
-UT-10
-Saved jobs
-Unauthorized
-User is not authenticated
-Save operation is rejected with an authentication error.
+## 7.3 Resume Builder Page
 
- 
-Trello and Discord Usage
-Evidence of Usage of Git 
-Individual Team Member Contributions
+The resume builder allows users to enter their professional information and generate a resume using AI.
 
+![Resume Builder Page](images/resume-builder.png)
 
-NAME
-ID
-Contribution
-Mostofa Ahmed Sajid
-2330066
-Frontend/UI and application coding.
-Kazi Ismat Nahar Epthi
-2330813
-Requirements analysis and SRS.
-Mithila Akter
-2220690
-SDS diagrams and Use-case narratives.
-Sayma Akter
-2320543
-Backend integration, testing, documentation.## 
+## 7.4 Cover Letter Page
+
+The cover letter page allows users to generate personalized cover letters based on job-related information.
+
+![Cover Letter Page](images/cover-letter.png)
+
+## 7.5 Job Finder Page
+
+The Job Finder page allows users to explore available job opportunities and discover relevant vacancies.
+
+![Job Finder Page](images/job-finder.png)
+
+---
+
+# 8. Nielsen's Usability Heuristics
+
+Nielsen's usability heuristics are ten general principles used to evaluate user interface usability.
+
+The following table explains how these principles are applied in JobBuddy.
+
+| No. | Usability Heuristic | Application in JobBuddy |
+|---|---|---|
+| 1 | Visibility of System Status | Display loading indicators and success or error messages during login, generation, saving, and exporting. |
+| 2 | Match Between System and Real World | Use familiar terms such as Resume, Cover Letter, Saved Jobs, and Application Status. |
+| 3 | User Control and Freedom | Allow users to edit information, remove saved jobs, and navigate back. |
+| 4 | Consistency and Standards | Maintain consistent buttons, colors, navigation, forms, and messages. |
+| 5 | Error Prevention | Validate required fields, emails, passwords, and other inputs before submission. |
+| 6 | Recognition Rather Than Recall | Provide labels, hints, examples, and visible options. |
+| 7 | Flexibility and Efficiency of Use | Make repeated tasks easier through reusable profile information and resume editing. |
+| 8 | Aesthetic and Minimalist Design | Maintain a clean layout with proper spacing and visual hierarchy. |
+| 9 | Help Users Recognize, Diagnose, and Recover from Errors | Display understandable error messages for invalid login details and network failures. |
+| 10 | Help and Documentation | Provide guidance for resume building, cover letter generation, and job searching. |
+
+---
+
+# 9. Unit Testing (Test Coverage and Quality)
+
+Unit testing is performed to verify that individual application modules and functions work as expected.
+
+The following test cases describe the planned and documented testing scenarios for JobBuddy.
+
+| Test ID | Module / Function | Test Type | Input / Condition | Expected Result |
+|---|---|---|---|---|
+| UT-01 | Registration Validation | Normal | Valid name, email, password, and confirmation | Sign-up request is attempted. |
+| UT-02 | Registration Validation | Boundary | Password length exactly 8 characters | Accepted by client-side minimum-length rule. |
+| UT-03 | Registration Validation | Invalid | Password shorter than 8 characters | Validation message appears; no sign-up request. |
+| UT-04 | Registration Validation | Invalid | Password and confirmation do not match | Validation message appears; no sign-up request. |
+| UT-05 | Login Validation | Invalid | Email or password is blank | Validation message appears; no authentication request. |
+| UT-06 | `SupabaseClient.signIn` | Exceptional | Supabase returns an authentication error | Method returns `success: false` and an error message. |
+| UT-07 | GroqClient Generation | Exceptional | API returns non-2xx response or network failure | Error is caught and a useful message is displayed. |
+| UT-08 | Resume Form Collection | Boundary | Optional education and experience lists are empty | Empty arrays are handled without crashing. |
+| UT-09 | Saved Jobs | Normal | Authenticated user saves a job | Database operation succeeds and the job is displayed. |
+| UT-10 | Saved Jobs | Unauthorized | User is not authenticated | Save operation is rejected with an authentication error. |
+
+---
+
+# 10. Project Management Tools
+
+The development team used project management and communication tools to organize tasks and coordinate development activities.
+
+## 10.1 Trello
+
+Trello was used for task organization and project progress tracking.
+
+It helped the team:
+
+- Divide project activities into manageable tasks.
+- Assign responsibilities to team members.
+- Monitor ongoing tasks.
+- Track completed and pending work.
+- Coordinate the development process.
+
+**Figure: Trello Project Management Evidence**
+
+![Trello Evidence](images/trello-evidence.png)
+
+## 10.2 Discord
+
+Discord was used as a communication platform for team discussions and coordination.
+
+It supported:
+
+- Team communication.
+- Sharing project updates.
+- Discussing technical problems.
+- Coordinating development activities.
+- Sharing project-related information.
+
+**Figure: Discord Communication Evidence**
+
+![Discord Evidence](images/discord-evidence.png)
+
+---
+
+# 11. Version Control – Git and GitHub
+
+Git was used for source code version control and project collaboration.
+
+It helped the team maintain the source code, track changes, and organize development activities.
+
+### Main Git Operations
+
+| Command | Purpose |
+|---|---|
+| `git init` | Initialize a Git repository |
+| `git clone` | Copy an existing repository |
+| `git add .` | Stage modified files |
+| `git commit -m "message"` | Save changes |
+| `git push` | Upload local commits |
+| `git pull` | Retrieve remote changes |
+| `git status` | Check repository status |
+| `git log` | View commit history |
+
+### Git Evidence
+
+Screenshots of the Git repository, commit history, and collaboration activities can be added below.
+
+**Figure: Git Repository Evidence**
+
+![Git Evidence](images/git-evidence.png)
+
+---
+
+# 12. Individual Team Member Contributions
+
+The following table summarizes the responsibilities assigned to each group member.
+
+| Name | Student ID | Contribution |
+|---|---|---|
+| Mostofa Ahmed Sajid | 2330066 | Frontend/UI development and application coding. |
+| Kazi Ismat Nahar Epthi | 2330813 | Requirements analysis and Software Requirement Specification (SRS). |
+| Mithila Akter | 2220690 | Software Design Specification (SDS), diagrams, and use case narratives. |
+| Sayma Akter | 2320543 | Backend integration, testing, and documentation. |
+
+---
+
+# 13. Conclusion
+
+JobBuddy is an AI-powered web application developed to simplify the process of preparing job application documents and finding suitable employment opportunities.
+
+The project combines AI-powered resume generation, personalized cover letter creation, and job-finding functionalities into one platform.
+
+By using HTML5, CSS3, Vanilla JavaScript, Supabase, and the Groq API, the team developed a modular application structure that supports maintainability and future improvements.
+
+Throughout the project, the team applied software engineering concepts such as requirement elicitation, requirement analysis, UML modeling, architectural design, coding standards, source code documentation, usability principles, and unit testing.
+
+Overall, JobBuddy demonstrates how AI and modern web technologies can help students, fresh graduates, and professionals prepare for employment opportunities more efficiently.
+
+---
+
+**Project:** JobBuddy – AI Resume and Cover Letter Builder with Job Finder
+
+**Course:** CSE451 – Software Engineering
+
+**Group:** 5
+
+**Semester:** Autumn 2026
+
+**Submission Date:** November 28, 2026
