@@ -431,13 +431,15 @@ The UML Use Case Diagram represents the interactions between different actors an
 
 **Figure: UML Use Case Diagram**
 
-![UML Use Case Diagram](images/use-case-diagram.png)
+![UML Use Case Diagram]
+<img width="723" height="1047" alt="Use-Case" src="https://github.com/user-attachments/assets/bf543aa5-1763-4f78-b846-d04a20553e07" />
 
 ## 3.2 State Diagram
 
 The State Diagram illustrates how an object changes its state in response to different events.
 
 The project uses state diagrams to represent important system processes and their possible transitions.
+
 
 **Figure: State Diagram**
 
